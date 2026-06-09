@@ -1,0 +1,8 @@
+Abra esta pasta no Android Studio.
+Ela precisa mostrar estes arquivos na raiz:
+- settings.gradle.kts
+- build.gradle.kts
+- gradle.properties
+- composeApp/
+
+Se aparecer erro de Gradle dizendo para usar gradle init, voce provavelmente abriu a pasta errada.
